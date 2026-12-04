@@ -5,8 +5,7 @@ Electrical engineering student at the University of Florida. I build and verify 
 ## Selected projects
 
 - [Low-Latency Ethernet MAC Transmitter](https://github.com/ethmarana/100mbps-ethernet): 100 Mb/s RMII transmit path with configurable cut-through buffering and a self-checking testbench.
-- [Systolic Array Accelerator](https://github.com/ethmarana/systolic-array-hardware-accelerator): 4×4 INT8 accelerator integrated with a Zynq ARM processor over AXI4-Lite.
-- [5-Stage RV32I Processor](https://github.com/ethmarana/5-stage-rv32i): Pipelined RISC-V core with forwarding and hazard handling, verified in QuestaSim.
+- [5-Stage RV32I Processor](https://github.com/ethmarana/5-stage-rv32i): Pipelined RISC-V core with forwarding and hazard handling
 
 <!--
 **ethmarana/ethmarana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
