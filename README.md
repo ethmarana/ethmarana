@@ -8,8 +8,6 @@ Electrical engineering student at the University of Florida. I build and verify 
 - [Systolic Array Accelerator](https://github.com/ethmarana/systolic-array-hardware-accelerator): 4×4 INT8 accelerator integrated with a Zynq ARM processor over AXI4-Lite.
 - [5-Stage RV32I Processor](https://github.com/ethmarana/5-stage-rv32i): Pipelined RISC-V core with forwarding and hazard handling, verified in QuestaSim.
 
-Interested in Summer 2027 FPGA/RTL design, digital verification, and hardware validation internships.
-
 <!--
 **ethmarana/ethmarana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
